@@ -1,0 +1,4 @@
+pillow>=10
+requests>=2.31
+psutil>=5.9
+mcp>=2.0

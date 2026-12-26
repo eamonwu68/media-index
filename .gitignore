@@ -1,0 +1,34 @@
+# Local virtual environment and installed dependencies
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Local-only configuration (machine paths, username) and data
+config.local.json
+*.sqlite
+*.sqlite-*
+*.sqlite-wal
+*.sqlite-shm
+*.db
+logs/
+thumbs/
+index.sqlite*
+
+# Test / QA artifacts that can contain private screenshots or local paths
+tests/ui_smoke_report.json
+tests/ui_smoke.py
+tests/mcp_smoke.py
+artifacts/
+playwright-report/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.log

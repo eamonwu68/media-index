@@ -1,0 +1,5 @@
+{
+  "_comment": "Copy to config.local.json (git-ignored) to override the defaults. Environment variables MEDIAINDEX_DATA and MEDIAINDEX_FIRST_SOURCE take precedence.",
+  "data_dir": "D:/MediaIndex",
+  "first_source": "D:/Screenshots"
+}
